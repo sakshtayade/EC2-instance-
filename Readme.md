@@ -1,16 +1,16 @@
-# ?? EC2 Instance Launch Project
+# EC2 Instance Launch Project
 
-## ?? Project Title
+##  Project Title
 Launch an EC2 Instance and Host a Website on AWS
 
 ---
 
-## ?? Project Description
+##  Project Description
 This project demonstrates how to launch an Amazon EC2 instance, configure security and networking, and deploy a live website using a web server. It covers core AWS concepts such as *AMI, instance types, security groups, SSH access, and public IP usage*.
 
 ---
 
-## ?? Objectives
+##  Objectives
 - Launch an EC2 instance using Amazon Linux
 - Configure Security Groups and networking
 - Connect to EC2 using SSH
@@ -19,7 +19,7 @@ This project demonstrates how to launch an Amazon EC2 instance, configure securi
 
 ---
 
-## ??? Services Used
+##  Services Used
 - Amazon EC2
 - Amazon VPC
 - Security Groups
@@ -28,10 +28,10 @@ This project demonstrates how to launch an Amazon EC2 instance, configure securi
 
 ---
 
-## ??? Project Architecture
+##  Project Architecture
 ![screenshort-1](./img/spotwebarch.png)
 
-## ?? Prerequisites
+##  Prerequisites
 - AWS Free Tier Account
 - Basic Linux commands
 - SSH client (Terminal / PuTTY)
@@ -39,9 +39,9 @@ This project demonstrates how to launch an Amazon EC2 instance, configure securi
 
 ---
 
-## ?? Steps to Launch EC2 Instance
+##  Steps to Launch EC2 Instance
 
-### 1?? Launch EC2 Instance
+### 1. Launch EC2 Instance
 - Login to AWS Console
 - Navigate to EC2 ? Launch Instance
 
@@ -53,7 +53,7 @@ This project demonstrates how to launch an Amazon EC2 instance, configure securi
 ![screenshort-3](./img/Screenshot%202025-12-13%20145208.png)
 ---
 
-### 2?? Configure Key Pair
+### 2. Configure Key Pair
 - Create a new key pair
 - Download .pem file
 - Keep it secure for SSH access
@@ -63,7 +63,7 @@ This project demonstrates how to launch an Amazon EC2 instance, configure securi
 ![screenshort-5](./img/Screenshot%202025-12-13%20145415.png)
 ---
 
-### 3?? Configure Security Group
+### 3. Configure Security Group
 Allow inbound traffic:
 
 | Type | Port | Source |
@@ -74,7 +74,7 @@ Allow inbound traffic:
 
 ---
 
-### 4?? Launch the Instance
+### 4. Launch the Instance
 - Review settings
 
 ![screenshort-6](./img/Screenshot%202025-12-13%20145415.png)
@@ -90,13 +90,13 @@ Allow inbound traffic:
 
 ---
 
-### ?? Summary
+### Summary
 Launching an EC2 instance involves creating a virtual server on AWS to run applications or host services. The process includes selecting an Amazon Machine Image (AMI), choosing an appropriate instance type, configuring networking and security groups, creating a key pair for secure access, and launching the instance. Once running, users can connect to the instance using SSH or RDP, install required software, and deploy applications.
 
 This process provides a scalable, secure, and cost-effective compute environment in the cloud and forms the foundation of many AWS solutions such as web hosting, application deployment, and DevOps workflows.
 
 
-## ????? Author
+## Author
 
 Sakshi Tayade
 *AWS / Cloud Engineer (Fresher)*
